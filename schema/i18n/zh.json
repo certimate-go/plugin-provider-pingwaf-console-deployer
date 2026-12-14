@@ -1,0 +1,6 @@
+{
+  "plugin.pingwaf.name": "PingWAF",
+  "plugin.pingwaf-console.name": "PingWAF - 面板自身",
+  "plugin.pingwaf-console.description": "使用 PingWAF 插件的授权凭据替换面板自身的 HTTPS 证书。",
+  "plugin.pingwaf-console.notice": "请先安装 PingWAF 插件，并选择其管理员凭据。此操作只替换面板自身的证书。"
+}

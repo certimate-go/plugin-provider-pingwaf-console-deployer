@@ -1,0 +1,6 @@
+{
+  "plugin.pingwaf.name": "PingWAF",
+  "plugin.pingwaf-console.name": "PingWAF - Console",
+  "plugin.pingwaf-console.description": "Replace the HTTPS certificate of the PingWAF console using credentials from the PingWAF plugin.",
+  "plugin.pingwaf-console.notice": "Install the PingWAF plugin and select its administrator credentials. This updates the console certificate only."
+}

@@ -1,0 +1,14 @@
+{
+  "provider_type": "pingwaf-console",
+  "access_provider_type": "pingwaf",
+  "binary": "pingwaf-console.exe",
+  "capability": "deploy",
+  "category": "other",
+  "display_name_key": "plugin.pingwaf-console.name",
+  "description": "Replace the HTTPS certificate of the PingWAF console using credentials from the PingWAF plugin.",
+  "icon": "pingwaf.svg",
+  "priority": 100,
+  "protocol_version": 4,
+  "usages": ["hosting"],
+  "version": "0.1.0"
+}

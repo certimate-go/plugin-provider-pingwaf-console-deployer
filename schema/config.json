@@ -1,0 +1,9 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "pingwaf-console",
+  "category": "deploy",
+  "schema": {
+    "columns": [],
+    "noticeKey": "plugin.pingwaf-console.notice"
+  }
+}
